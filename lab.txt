@@ -1,0 +1,10 @@
+Iris split 0 | probabilities computed from weights
+Level   Context +   True rate   Course mean   Variant mean   Course error   Variant error
+    0          20       0.500         0.532          0.576         0.0327          0.1018
+Confident mistakes 1 vs 3
+    4          20       0.500         0.566          0.571         0.1433          0.1308
+Confident mistakes 5 vs 4
+    8          20       0.500         0.578          0.577         0.1919          0.1651
+Confident mistakes 10 vs 6
+   12          22       0.500         0.601          0.600         0.2162          0.1967
+Confident mistakes 12 vs 7

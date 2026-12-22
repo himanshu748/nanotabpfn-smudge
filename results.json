@@ -1,0 +1,252 @@
+{
+  "sha256": {
+    "baseline": "7bd580c26f08c5f854d52e17c1f6e93734c19ba768b9e038bb677aa9d32bdcbe",
+    "changed": "fc17d2c91d6510bdb540bd0d3b81a590407deb7516c45d258997a84fff06d7f7"
+  },
+  "results": {
+    "0": {
+      "baseline": {
+        "brier": 0.123041,
+        "accuracy": 0.853333,
+        "signed_bias": 0.001009,
+        "predicted_rate": 0.501009,
+        "true_rate": 0.5,
+        "high_confidence_errors": 5.4
+      },
+      "changed": {
+        "brier": 0.138782,
+        "accuracy": 0.820667,
+        "signed_bias": 0.026917,
+        "predicted_rate": 0.526917,
+        "true_rate": 0.5,
+        "high_confidence_errors": 4.52
+      },
+      "logistic": {
+        "brier": 0.085171,
+        "accuracy": 0.885667,
+        "signed_bias": -0.000664,
+        "predicted_rate": 0.499336,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.26
+      },
+      "constant": {
+        "brier": 0.25,
+        "accuracy": 0.5,
+        "signed_bias": 0.0,
+        "predicted_rate": 0.5,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.0
+      },
+      "by_task": {
+        "Iris": [
+          0.046878,
+          0.139169,
+          0
+        ],
+        "Wine": [
+          0.091505,
+          0.078855,
+          7
+        ],
+        "Digits": [
+          0.139587,
+          0.136692,
+          6
+        ],
+        "Tumour": [
+          0.07196,
+          0.087099,
+          0
+        ],
+        "Diabetes": [
+          0.265274,
+          0.252092,
+          8
+        ]
+      }
+    },
+    "4": {
+      "baseline": {
+        "brier": 0.180162,
+        "accuracy": 0.778667,
+        "signed_bias": -0.055686,
+        "predicted_rate": 0.444314,
+        "true_rate": 0.5,
+        "high_confidence_errors": 7.34
+      },
+      "changed": {
+        "brier": 0.154609,
+        "accuracy": 0.789667,
+        "signed_bias": 0.011139,
+        "predicted_rate": 0.511139,
+        "true_rate": 0.5,
+        "high_confidence_errors": 4.04
+      },
+      "logistic": {
+        "brier": 0.108076,
+        "accuracy": 0.872,
+        "signed_bias": -0.040679,
+        "predicted_rate": 0.459321,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.1
+      },
+      "constant": {
+        "brier": 0.253,
+        "accuracy": 0.5,
+        "signed_bias": -0.04,
+        "predicted_rate": 0.46,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.0
+      },
+      "by_task": {
+        "Iris": [
+          0.215764,
+          0.176609,
+          8
+        ],
+        "Wine": [
+          0.108147,
+          0.075893,
+          9
+        ],
+        "Digits": [
+          0.165345,
+          0.142102,
+          7
+        ],
+        "Tumour": [
+          0.136042,
+          0.11234,
+          7
+        ],
+        "Diabetes": [
+          0.275513,
+          0.2661,
+          7
+        ]
+      }
+    },
+    "8": {
+      "baseline": {
+        "brier": 0.196878,
+        "accuracy": 0.757667,
+        "signed_bias": -0.053286,
+        "predicted_rate": 0.446714,
+        "true_rate": 0.5,
+        "high_confidence_errors": 8.02
+      },
+      "changed": {
+        "brier": 0.161621,
+        "accuracy": 0.783667,
+        "signed_bias": 0.017136,
+        "predicted_rate": 0.517136,
+        "true_rate": 0.5,
+        "high_confidence_errors": 3.72
+      },
+      "logistic": {
+        "brier": 0.128479,
+        "accuracy": 0.858667,
+        "signed_bias": -0.029994,
+        "predicted_rate": 0.470006,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.0
+      },
+      "constant": {
+        "brier": 0.253,
+        "accuracy": 0.5,
+        "signed_bias": -0.03,
+        "predicted_rate": 0.47,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.0
+      },
+      "by_task": {
+        "Iris": [
+          0.305827,
+          0.210148,
+          10
+        ],
+        "Wine": [
+          0.100702,
+          0.078884,
+          9
+        ],
+        "Digits": [
+          0.162818,
+          0.146412,
+          7
+        ],
+        "Tumour": [
+          0.162666,
+          0.138946,
+          8
+        ],
+        "Diabetes": [
+          0.252375,
+          0.233716,
+          8
+        ]
+      }
+    },
+    "12": {
+      "baseline": {
+        "brier": 0.231284,
+        "accuracy": 0.718333,
+        "signed_bias": -0.052819,
+        "predicted_rate": 0.447181,
+        "true_rate": 0.5,
+        "high_confidence_errors": 9.48
+      },
+      "changed": {
+        "brier": 0.186607,
+        "accuracy": 0.745,
+        "signed_bias": 0.024998,
+        "predicted_rate": 0.524998,
+        "true_rate": 0.5,
+        "high_confidence_errors": 4.54
+      },
+      "logistic": {
+        "brier": 0.160067,
+        "accuracy": 0.835667,
+        "signed_bias": 0.005096,
+        "predicted_rate": 0.505096,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.0
+      },
+      "constant": {
+        "brier": 0.25175,
+        "accuracy": 0.5,
+        "signed_bias": 0.005,
+        "predicted_rate": 0.505,
+        "true_rate": 0.5,
+        "high_confidence_errors": 0.0
+      },
+      "by_task": {
+        "Iris": [
+          0.389566,
+          0.218203,
+          10
+        ],
+        "Wine": [
+          0.122958,
+          0.107629,
+          6
+        ],
+        "Digits": [
+          0.200873,
+          0.16904,
+          7
+        ],
+        "Tumour": [
+          0.187451,
+          0.190448,
+          5
+        ],
+        "Diabetes": [
+          0.255572,
+          0.247713,
+          7
+        ]
+      }
+    }
+  }
+}
